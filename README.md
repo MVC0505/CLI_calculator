@@ -21,7 +21,7 @@ A command-line calculator application built with Python that supports basic arit
 1. Clone or download the repository to your local machine.
 2. Navigate to the project directory:
    ```
-   cd c:\Users\RUTHVIK REDDY\Downloads\CLI_calculator
+   cd ..\CLI_calculator
    ```
 
 ## Usage
@@ -75,3 +75,4 @@ CLI_calculator/
   calculator.py
   README.md
 ```
+
